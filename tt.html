@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Time Table</title>
+
+    <style>
+        
+table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #555;
+    width: 9%;
+    height: 45px; 
+    text-align: center;
+    vertical-align: middle;
+    padding: 3px;
+    word-wrap: break-word;
+    font-size: 28px;
+}
+
+/* First column */
+th:first-child {
+    width: 8%;
+}
+
+/* Header */
+table tr:first-child th {
+    background-color: #263A4A;
+    color: white;
+}
+
+/* Monday, Wednesday, Friday */
+.day1 {
+    background-color: #D6EAF8;
+}
+
+/* Tuesday, Thursday, Saturday */
+.day2 {
+    background-color: #A9DFBF;
+}
+
+/* Tea Break */
+.break {
+    background-color: #5499C7;
+    color: white;
+    font-weight: bold;
+}
+
+/* Labs */
+.lab {
+    background-color: #C9B6E4;
+    font-weight: bold;
+}
+
+.mini-project {
+    background-color: #E8B4B8;
+    font-weight: bold;
+}
+
+/* Header */
+table tr:first-child th {
+    background-color: #2874A6;
+    color: white;
+}
+tfoot td {
+    background-color: #2E7DAA;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    height: 45px;
+}
+
+/* Student details */
+.student-details {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+    </style>
+</head>
+
+<body>
+
+    <p class="student-details">
+    <b>Name:</b> Lakshmi S
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    <b>USN:</b> 1BI24CS108
+</p>
+<h1 align="center">5th SEMESTER TIME TABLE</h1>
+
+
+
+<table>
+
+    <!-- HEADER -->
+    <tr>
+        <th>TIME<br>DAYS</th>
+
+        <th>8.00<br>to<br>9.00</th>
+        <th>9.00<br>to<br>10.00</th>
+        <th>10.00<br>to<br>10.30</th>
+        <th>10.30<br>to<br>11.30</th>
+        <th>11.30<br>to<br>12.30</th>
+        <th>12.30<br>to<br>1.30</th>
+        <th>1.30<br>to<br>2.30</th>
+        <th>2.30<br>to<br>3.30</th>
+        <th>3.30<br>to<br>4.30</th>
+        <th>4.30<br>to<br>5.30</th>
+    </tr>
+
+
+    <!-- MONDAY -->
+
+    <tr class="day1">
+        <th rowspan="3">MON</th>
+
+        <td>CNS</td>
+        <td>TOC</td>
+
+        <td rowspan="18" class="break">
+            <b>TEA<br>BREAK</b>
+        </td>
+
+        <td>AI</td>
+        <td>SE</td>
+        <td>RM</td>
+        <td></td>
+        <td rowspan="3" colspan="2" class="mini-project">MINI PROJECT</td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr class="day1">
+        <td>KNP</td>
+        <td>SHG</td>
+
+        <td>MJ</td>
+        <td>MH</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr class="day1">
+        <td>519</td>
+        <td>519</td>
+
+        <td>519</td>
+        <td>519</td>
+        <td>519</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+
+    <!-- TUESDAY -->
+
+    <tr class="day2">
+        <th rowspan="3">TUE</th>
+
+        <td></td>
+        <td></td>
+
+        <td>SE</td>
+        <td>RM</td>
+        <td>AI</td>
+        <td>SE</td>
+        <td>TOC</td>
+        <td>CNS</td>
+        <td></td>
+    </tr>
+
+    <tr class="day2">
+        <td></td>
+        <td></td>
+
+        <td>MH</td>
+        <td></td>
+        <td>MJ</td>
+        <td>MH</td>
+        <td>SHG</td>
+        <td>KNP</td>
+        <td></td>
+    </tr>
+
+    <tr class="day2">
+        <td></td>
+        <td></td>
+
+        <td>521</td>
+        <td>519</td>
+        <td>521</td>
+        <td>521</td>
+        <td>521</td>
+        <td>521</td>
+        <td></td>
+    </tr>
+
+
+    <!-- WEDNESDAY -->
+
+    <tr class="day1">
+        <th rowspan="3">WED</th>
+
+        <td>RM</td>
+        <td>SE</td>
+
+        <td>TOC</td>
+        <td>AI</td>
+        <td></td>
+
+        <td class="lab" colspan="2">WT Lab/<br>CNS Lab</td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr class="day1">
+        <td></td>
+        <td>MH</td>
+
+        <td>SHG</td>
+        <td>MJ</td>
+        <td></td>
+
+        <td class="lab">B1+B2</td>
+        <td class="lab">B3+B4</td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr class="day1">
+        <td>519</td>
+        <td>519</td>
+
+        <td>519</td>
+        <td>519</td>
+        <td></td>
+
+        <td class="lab">503</td>
+        <td class="lab">527A</td>
+        <td></td>
+        <td></td>
+    </tr>
+
+
+    <!-- THURSDAY -->
+
+    <tr class="day2">
+        <th rowspan="3">THU</th>
+
+        <td></td>
+        <td></td>
+
+        <td>Online</td>
+        <td></td>
+        <td rowspan="3" colspan="2" class="mini-project">MINI PROJECT</td>
+
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr class="day2">
+        <td></td>
+        <td></td>
+
+        <td>EVS</td>
+        <td></td>
+        <td></td>
+
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr  class="day2">
+        <td></td>
+        <td></td>
+
+        <td>KRS</td>
+        <td></td>
+        <td></td>
+
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+
+    <!-- FRIDAY -->
+
+    <tr class="day1">
+        <th rowspan="3">FRI</th>
+
+        <td class="lab" colspan="2">WT Lab/<br>CNS Lab</td>
+        
+
+        <td>TOC</td>
+        <td>CNS</td>
+        <td></td>
+
+        <td>RM</td>
+        <td>SE</td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr class="day1">
+        <td class="lab">B3+B4</td>
+        <td class="lab">B1+B2</td>
+
+        <td>SHG</td>
+        <td>KNP</td>
+        <td></td>
+
+        <td></td>
+        <td>MH</td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr class="day1">
+        <td class="lab">503</td>
+        <td class="lab">527A</td>
+
+        <td>527C</td>
+        <td>527C</td>
+        <td></td>
+
+        <td>527C</td>
+        <td>527C</td>
+        <td></td>
+        <td></td>
+    </tr>
+
+
+    <!-- SATURDAY - 3 ROWS -->
+
+    <tr class="day2">
+        <th rowspan="3">SAT</th>
+
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr class="day2">
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tr class="day2">
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+
+    <tfoot>
+    <tr>
+        <td colspan="11">
+            5th Semester CSE | Class Timetable
+        </td>
+    </tr>
+</tfoot>
+</table>
+
+</body>
+</html>
