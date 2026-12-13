@@ -1,35 +1,98 @@
-# Lakshmi S — Resume and Bio-data Website
+# Lakshmi S – Personal Portfolio Website
 
-A responsive multi-page personal website created using HTML5, CSS3, JavaScript and jQuery.
+A responsive multi-page personal website showcasing my resume, academic background, technical skills, projects, achievements and personal information.
 
-## Project contents
-- `index.html` — Home page
-- `resume.html` — Resume with education, skills, projects and achievements
-- `biodata.html` — Bio-data with personal details, education, hobbies and declaration
-- `css/style.css` — Shared responsive styling
-- `js/script.js` — jQuery navigation, dynamic year and print actions
-- `images/profile.jpeg` — Photograph extracted from the uploaded resume
+## 🌐 Live Website
+https://lakshmis31-portfolio.netlify.app
 
-## Run locally
-1. Extract `Resume-Biodata-Website.zip`.
-2. Open the extracted folder in Visual Studio Code.
-3. Open `index.html` in a browser, or install the VS Code Live Server extension.
-4. Right-click `index.html` and select **Open with Live Server**.
-5. Use the navigation bar to open Resume and Bio-data.
+## 📌 About the Project
 
-jQuery is loaded from the jQuery CDN, so an internet connection is required for the jQuery-powered interactions.
+This website was developed using HTML, CSS, JavaScript and jQuery. It contains multiple webpages with a clean and responsive design.
 
-## Deploy free with GitHub Pages
-1. Sign in to GitHub and create a **public** repository, e.g. `resume-biodata-website`.
-2. Upload the contents of this folder to the repository root. Keep `index.html` at the root.
-3. Open **Settings → Pages** in the repository.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Choose branch `main` and folder `/ (root)`, then click **Save**.
-6. Wait for the Pages deployment to finish.
-7. The site URL will be `https://YOUR-USERNAME.github.io/resume-biodata-website/`.
-8. Test all three pages and profile links.
+## 📄 Website Pages
 
-## Notes
-- The date of birth is intentionally not displayed, following the user's explicit preference.
-- Review contact information and profile URLs before making the repository public.
-- The Print / Save as PDF buttons use the browser's print dialog.
+### 1. Home Page
+- Personal introduction
+- Profile photograph
+- Navigation to Resume and Bio-data
+- Social profile links
+
+### 2. Resume Page
+- Academic education
+- Technical skills
+- Projects
+- Achievements
+- Professional profile links
+
+### 3. Bio-data Page
+- Personal details
+- Educational qualifications
+- Languages known
+- Hobbies and interests
+- Declaration
+
+## 🛠️ Technologies Used
+
+- **HTML5** – Structure of webpages
+- **CSS3** – Styling and responsive design
+- **JavaScript** – Interactive functionality
+- **jQuery** – DOM manipulation and event handling
+
+## ✨ Features
+
+- Multiple interconnected webpages
+- Responsive design for desktop and mobile devices
+- Interactive navigation menu
+- Dynamic copyright year
+- Print / Save as PDF functionality
+- External social profile links
+
+## 📂 Project Structure
+
+```text
+lakshmis-portfolio/
+│
+├── index.html
+├── resume.html
+├── biodata.html
+├── README.md
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── images/
+    └── profile.jpeg
+```
+
+## 🚀 How to Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Lakshmi3126/lakshmis-portfolio.git
+   ```
+
+2. Open the project folder in Visual Studio Code.
+
+3. Open `index.html` in your browser or use the Live Server extension.
+
+4. Navigate between the Home, Resume and Bio-data pages.
+
+## ☁️ Deployment
+
+The website is designed as a static website and can be hosted using cloud hosting platforms such as Netlify.
+
+## 👩‍💻 Author
+
+**Lakshmi S**
+
+- GitHub: [Lakshmi3126](https://github.com/Lakshmi3126)
+- LinkedIn: [Lakshmi S](https://www.linkedin.com/in/lakshmi-s-4551a4330/)
+- LeetCode: [lakshmis3126](https://leetcode.com/u/lakshmis3126/)
+
+---
+
+Developed as a multi-page Resume and Bio-data website using HTML, CSS, JavaScript and jQuery.
