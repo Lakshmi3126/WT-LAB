@@ -1,13 +1,22 @@
+
 # Program 1 – Basic HTML Tags
 
 ## Aim
-Create a web page demonstrating commonly used HTML tags and text-formatting elements.
+To create a web page using basic HTML tags and formatting elements.
 
-## Description
-The page demonstrates the marquee, heading tags (`h1` to `h6`), paragraphs, horizontal lines, line breaks, blockquotes, preformatted text, and logical text-formatting tags. The lab also asks students to create their own biodata/resume.
+## Concepts Used
+- HTML headings (`h1` to `h6`)
+- Paragraphs and line breaks
+- Horizontal lines
+- Marquee
+- Blockquote and preformatted text
+- Logical formatting tags
 
-## Technologies Used
+## Technologies
 - HTML
 
+## How to Run
+1. Open `index.html` in a web browser.
+
 ## Output
-![Program 1 Output](Program 1/ouptut.png)
+![Program 1 Output](ouptut.png)
