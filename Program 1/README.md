@@ -10,6 +10,4 @@ The page demonstrates the marquee, heading tags (`h1` to `h6`), paragraphs, hori
 - HTML
 
 ## Output
-Add your output screenshot below. Rename the image to `output.png` or update the filename in this link.
-
-![Program 1 Output](output.png)
+![Program 1 Output](Program 1/ouptut.png)
