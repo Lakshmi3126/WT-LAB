@@ -47,9 +47,3 @@ This repository contains **10 lab programs and 2 assignments** completed as part
 **Lakshmi S**
 
 - [GitHub](https://github.com/Lakshmi3126)
-- [LinkedIn](https://www.linkedin.com/in/lakshmi-s-4551a4330/)
-- [LeetCode](https://leetcode.com/u/lakshmis3126/)
-
----
-
-⭐ *This repository contains my Web Technology laboratory programs and assignments.*
