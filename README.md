@@ -1,4 +1,4 @@
-# Web Technology Lab – VTU
+# Web Technology Lab 
 
 A collection of Web Technology lab programs and assignments covering HTML, CSS, JavaScript, jQuery, AJAX, JSON, React and PHP with MySQL.
 
